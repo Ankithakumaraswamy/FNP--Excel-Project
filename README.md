@@ -1,4 +1,5 @@
 # 🌸 Ferns & Petals (FNP) — Sales Analysis Dashboard
+Dashboard Preview Dashboard.png
 
 ## Executive Summary
 
