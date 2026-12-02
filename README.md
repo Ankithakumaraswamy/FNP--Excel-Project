@@ -19,11 +19,11 @@ An interactive **Microsoft Excel dashboard** was built to answer 10 core busines
 
 ### Key Insights
 
-- **Revenue by Occasion:** Anniversary and Raksha Bandhan generate the highest revenue among all occasions, followed closely by Holi, with Diwali and Birthday trailing behind — suggesting gifting behavior skews toward relationship-based occasions over festivals.
+- **Revenue by Occasion:** Anniversary and Raksha Bandhan generate the highest revenue among all occasions, followed closely by Holi, with Birthday, Valentine's Day and Diwali trailing behind — suggesting gifting behavior skews toward relationship-based occasions over festivals.
 - **Revenue by Category:** Colors (likely festival/Holi-related products) and Soft Toys / Sweets are the top-performing categories by revenue, while Mugs and Plants contribute comparatively less.
 - **Monthly Sales Trend:** Sales show sharp seasonal spikes — most notably in February (Valentine's season) and August (Raksha Bandhan season) — with steep drops in the months between, highlighting FNP's strong dependence on occasion-driven demand rather than steady year-round sales.
 - **Order Time (Hourly):** Order volume fluctuates throughout the day without one dominant peak, though activity trends slightly higher in the evening hours — useful for planning staffing and customer support windows.
-- **Top 5 Products:** "Magnam Set" and "Quia Gift" are the leading revenue generators among individual products, each contributing over ₹1,00,000, followed closely by Dolores Gift, Harum Pack and Deserunt Box — indicating strong demand for premium/bundled gift sets.
+- **Top 5 Products:** Four products each generate over ₹1,00,000 in revenue — "Magnam Set" (₹1,21,905), "Quia Gift" (₹1,14,476), "Dolores Gift" and "Harum Pack" — with "Deserunt Box" just below, indicating strong demand for premium/bundled gift sets.
 - **Top Cities by Orders:** Order volume is fairly distributed across cities like Imphal, Dhanbad, Kavali and Haridwar rather than concentrated in one metro, pointing to strong Tier-2/Tier-3 city demand for FNP.
 - **Delivery Performance:** With an average delivery time of 5.53 days, there is room to investigate whether higher order quantities or specific cities are driving up delivery time, and whether faster fulfillment could improve customer satisfaction and repeat purchases.
 
@@ -79,6 +79,7 @@ The three tables were joined on `Customer_ID` and `Product_ID`. The problem stat
 
 ## Files in This Repository
 
+- `Dashboard_fnp.xlsx` — Excel workbook with the PivotTables, PivotCharts, slicers, timelines and the interactive dashboard
 - `Dashboard.png` — Screenshot of the interactive sales dashboard
 - `Datasets/` — Source data (`orders.csv`, `products.csv`, `customers.csv`)
 - `Ferns and Petals Sales Analysis.pdf` — Problem statement
